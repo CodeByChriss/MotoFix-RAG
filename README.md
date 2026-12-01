@@ -1,3 +1,5 @@
+<div align="center">
+
 # 🏍️ MotoFix — RAG sobre SQL Server 2025
 
 > Motor de conocimiento semántico con **Retrieval-Augmented Generation (RAG)** construido íntegramente dentro de **SQL Server 2025** y ejecutado **100 % en local** con modelos de **Ollama**. Proyecto de preparación para la certificación **Microsoft DP-800: SQL AI Developer Associate**.
@@ -7,6 +9,8 @@
 ![Ollama](https://img.shields.io/badge/Ollama-local%20LLM-000000)
 ![Nivel](https://img.shields.io/badge/Nivel-3%20Avanzado-success)
 ![Certificación](https://img.shields.io/badge/Microsoft-DP--800-5E5E5E?logo=microsoft)
+
+</div>
 
 **Informe completo con capturas:** [`MotoFix.pdf`](MotoFix.pdf)
 
